@@ -15,8 +15,8 @@ about:
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
-  generated: Thu Nov 26 13:13:34 2026
-  timestamp: 1795698814
+  generated: Thu Dec 10 18:59:09 2026
+  timestamp: 1796929149
   url: https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator
 compute:
   instance:
@@ -2088,7 +2088,7 @@ compute:
           month_spot: 3958.4896
         australia-southeast2:
           hour: 57.5322516164384
-          hour_spot: 5.36457643835617
+          hour_spot: 5.36457643835616
           month: 41998.54368
           month_spot: 3916.1408
         europe-central2:
@@ -2143,7 +2143,7 @@ compute:
           month_spot: 3753.3536
         europe-west8:
           hour: 47.0384460230137
-          hour_spot: 4.40419945205479
+          hour_spot: 4.4041994520548
           month: 34338.0655968
           month_spot: 3215.0656
         europe-west9:
@@ -2684,7 +2684,7 @@ compute:
           month_3y: 8227.58931256
           month_spot: 1750.42008
         europe-west9:
-          hour: 25.6621022835068
+          hour: 25.6621022835069
           hour_spot: 8.7807981369863
           month: 18733.33466696
           month_1y: 12994.92373824
@@ -2907,7 +2907,7 @@ compute:
           month_3y: 15619.53340448
           month_spot: 3335.2352
         europe-southwest1:
-          hour: 52.2091007014794
+          hour: 52.2091007014795
           hour_spot: 4.8077477260274
           month: 38112.64351208
           month_1y: 26437.94816072
@@ -3054,7 +3054,7 @@ compute:
           month_3y: 15963.48823408
           month_spot: 13184.10096
         us-south1:
-          hour: 52.2091007014795
+          hour: 52.2091007014794
           hour_spot: 12.5760848219178
           month: 38112.64351208
           month_1y: 26437.94816072
@@ -123248,6 +123248,13 @@ compute:
           month_1y: 17.23238
           month_3y: 11.74935
           month_spot: 7.68106
+        asia-south1:
+          hour: 0.03378
+          hour_spot: 0.013511
+          month: 24.6594
+          month_1y: 16.27535
+          month_3y: 11.09673
+          month_spot: 9.86303
         asia-southeast1:
           hour: 0.04006
           hour_spot: 0.024022
@@ -123336,6 +123343,13 @@ compute:
           month_1y: 275.71808
           month_3y: 187.9896
           month_spot: 122.89696
+        asia-south1:
+          hour: 0.54048
+          hour_spot: 0.216176
+          month: 394.5504
+          month_1y: 260.4056
+          month_3y: 177.54768
+          month_spot: 157.80848
         asia-southeast1:
           hour: 0.64096
           hour_spot: 0.384352
@@ -123424,6 +123438,13 @@ compute:
           month_1y: 34.46476
           month_3y: 23.4987
           month_spot: 15.36212
+        asia-south1:
+          hour: 0.06756
+          hour_spot: 0.027022
+          month: 49.3188
+          month_1y: 32.5507
+          month_3y: 22.19346
+          month_spot: 19.72606
         asia-southeast1:
           hour: 0.08012
           hour_spot: 0.048044
@@ -123512,6 +123533,13 @@ compute:
           month_1y: 551.43616
           month_3y: 375.9792
           month_spot: 245.79392
+        asia-south1:
+          hour: 1.08096
+          hour_spot: 0.432352
+          month: 789.1008
+          month_1y: 520.8112
+          month_3y: 355.09536
+          month_spot: 315.61696
         asia-southeast1:
           hour: 1.28192
           hour_spot: 0.768704
@@ -123600,6 +123628,13 @@ compute:
           month_1y: 68.92952
           month_3y: 46.9974
           month_spot: 30.72424
+        asia-south1:
+          hour: 0.13512
+          hour_spot: 0.054044
+          month: 98.6376
+          month_1y: 65.1014
+          month_3y: 44.38692
+          month_spot: 39.45212
         asia-southeast1:
           hour: 0.16024
           hour_spot: 0.096088
@@ -123688,6 +123723,13 @@ compute:
           month_1y: 827.15424
           month_3y: 563.9688
           month_spot: 368.69088
+        asia-south1:
+          hour: 1.62144
+          hour_spot: 0.648528
+          month: 1183.6512
+          month_1y: 781.2168
+          month_3y: 532.64304
+          month_spot: 473.42544
         asia-southeast1:
           hour: 1.92288
           hour_spot: 1.153056
@@ -123776,6 +123818,13 @@ compute:
           month_1y: 1102.87232
           month_3y: 751.9584
           month_spot: 491.58784
+        asia-south1:
+          hour: 2.16192
+          hour_spot: 0.864704
+          month: 1578.2016
+          month_1y: 1041.6224
+          month_3y: 710.19072
+          month_spot: 631.23392
         asia-southeast1:
           hour: 2.56384
           hour_spot: 1.537408
@@ -123864,6 +123913,13 @@ compute:
           month_1y: 137.85904
           month_3y: 93.9948
           month_spot: 61.44848
+        asia-south1:
+          hour: 0.27024
+          hour_spot: 0.108088
+          month: 197.2752
+          month_1y: 130.2028
+          month_3y: 88.77384
+          month_spot: 78.90424
         asia-southeast1:
           hour: 0.32048
           hour_spot: 0.192176
@@ -123952,6 +124008,13 @@ compute:
           month_1y: 26.81582
           month_3y: 18.28431
           month_spot: 11.95594
+        asia-south1:
+          hour: 0.05256
+          hour_spot: 0.021023
+          month: 38.3688
+          month_1y: 25.32443
+          month_3y: 17.26815
+          month_spot: 15.34679
         asia-southeast1:
           hour: 0.06232
           hour_spot: 0.037378
@@ -124040,6 +124103,13 @@ compute:
           month_1y: 429.05312
           month_3y: 292.54896
           month_spot: 191.29504
+        asia-south1:
+          hour: 0.84096
+          hour_spot: 0.336368
+          month: 613.9008
+          month_1y: 405.19088
+          month_3y: 276.2904
+          month_spot: 245.54864
         asia-southeast1:
           hour: 0.99712
           hour_spot: 0.598048
@@ -124128,6 +124198,13 @@ compute:
           month_1y: 53.63164
           month_3y: 36.56862
           month_spot: 23.91188
+        asia-south1:
+          hour: 0.10512
+          hour_spot: 0.042046
+          month: 76.7376
+          month_1y: 50.64886
+          month_3y: 34.5363
+          month_spot: 30.69358
         asia-southeast1:
           hour: 0.12464
           hour_spot: 0.074756
@@ -124216,6 +124293,13 @@ compute:
           month_1y: 858.10624
           month_3y: 585.09792
           month_spot: 382.59008
+        asia-south1:
+          hour: 1.68192
+          hour_spot: 0.672736
+          month: 1227.8016
+          month_1y: 810.38176
+          month_3y: 552.5808
+          month_spot: 491.09728
         asia-southeast1:
           hour: 1.99424
           hour_spot: 1.196096
@@ -124304,6 +124388,13 @@ compute:
           month_1y: 107.26328
           month_3y: 73.13724
           month_spot: 47.82376
+        asia-south1:
+          hour: 0.21024
+          hour_spot: 0.084092
+          month: 153.4752
+          month_1y: 101.29772
+          month_3y: 69.0726
+          month_spot: 61.38716
         asia-southeast1:
           hour: 0.24928
           hour_spot: 0.149512
@@ -124392,6 +124483,13 @@ compute:
           month_1y: 1287.15936
           month_3y: 877.64688
           month_spot: 573.88512
+        asia-south1:
+          hour: 2.52288
+          hour_spot: 1.009104
+          month: 1841.7024
+          month_1y: 1215.57264
+          month_3y: 828.8712
+          month_spot: 736.64592
         asia-southeast1:
           hour: 2.99136
           hour_spot: 1.794144
@@ -124480,6 +124578,13 @@ compute:
           month_1y: 1716.21248
           month_3y: 1170.19584
           month_spot: 765.18016
+        asia-south1:
+          hour: 3.36384
+          hour_spot: 1.345472
+          month: 2455.6032
+          month_1y: 1620.76352
+          month_3y: 1105.1616
+          month_spot: 982.19456
         asia-southeast1:
           hour: 3.98848
           hour_spot: 2.392192
@@ -124568,6 +124673,13 @@ compute:
           month_1y: 214.52656
           month_3y: 146.27448
           month_spot: 95.64752
+        asia-south1:
+          hour: 0.42048
+          hour_spot: 0.168184
+          month: 306.9504
+          month_1y: 202.59544
+          month_3y: 138.1452
+          month_spot: 122.77432
         asia-southeast1:
           hour: 0.49856
           hour_spot: 0.299024
@@ -124656,6 +124768,13 @@ compute:
           month_1y: 20.42686
           month_3y: 13.92767
           month_spot: 9.10602
+        asia-south1:
+          hour: 0.04004
+          hour_spot: 0.016015
+          month: 29.2292
+          month_1y: 19.29171
+          month_3y: 13.15387
+          month_spot: 11.69095
         asia-southeast1:
           hour: 0.04748
           hour_spot: 0.028474
@@ -124744,6 +124863,13 @@ compute:
           month_1y: 326.82976
           month_3y: 222.84272
           month_spot: 145.69632
+        asia-south1:
+          hour: 0.64064
+          hour_spot: 0.25624
+          month: 467.6672
+          month_1y: 308.66736
+          month_3y: 210.46192
+          month_spot: 187.0552
         asia-southeast1:
           hour: 0.75968
           hour_spot: 0.455584
@@ -124832,6 +124958,13 @@ compute:
           month_1y: 40.85372
           month_3y: 27.85534
           month_spot: 18.21204
+        asia-south1:
+          hour: 0.08008
+          hour_spot: 0.03203
+          month: 58.4584
+          month_1y: 38.58342
+          month_3y: 26.30774
+          month_spot: 23.3819
         asia-southeast1:
           hour: 0.09496
           hour_spot: 0.056948
@@ -124920,6 +125053,13 @@ compute:
           month_1y: 653.65952
           month_3y: 445.68544
           month_spot: 291.39264
+        asia-south1:
+          hour: 1.28128
+          hour_spot: 0.51248
+          month: 935.3344
+          month_1y: 617.33472
+          month_3y: 420.92384
+          month_spot: 374.1104
         asia-southeast1:
           hour: 1.51936
           hour_spot: 0.911168
@@ -125008,6 +125148,13 @@ compute:
           month_1y: 81.70744
           month_3y: 55.71068
           month_spot: 36.42408
+        asia-south1:
+          hour: 0.16016
+          hour_spot: 0.06406
+          month: 116.9168
+          month_1y: 77.16684
+          month_3y: 52.61548
+          month_spot: 46.7638
         asia-southeast1:
           hour: 0.18992
           hour_spot: 0.113896
@@ -125096,6 +125243,13 @@ compute:
           month_1y: 980.48928
           month_3y: 668.52816
           month_spot: 437.08896
+        asia-south1:
+          hour: 1.92192
+          hour_spot: 0.76872
+          month: 1403.0016
+          month_1y: 926.00208
+          month_3y: 631.38576
+          month_spot: 561.1656
         asia-southeast1:
           hour: 2.27904
           hour_spot: 1.366752
@@ -125184,6 +125338,13 @@ compute:
           month_1y: 1307.31904
           month_3y: 891.37088
           month_spot: 582.78528
+        asia-south1:
+          hour: 2.56256
+          hour_spot: 1.02496
+          month: 1870.6688
+          month_1y: 1234.66944
+          month_3y: 841.84768
+          month_spot: 748.2208
         asia-southeast1:
           hour: 3.03872
           hour_spot: 1.822336
@@ -125272,6 +125433,13 @@ compute:
           month_1y: 163.41488
           month_3y: 111.42136
           month_spot: 72.84816
+        asia-south1:
+          hour: 0.32032
+          hour_spot: 0.12812
+          month: 233.8336
+          month_1y: 154.33368
+          month_3y: 105.23096
+          month_spot: 93.5276
         asia-southeast1:
           hour: 0.37984
           hour_spot: 0.227792
